@@ -1,18 +1,19 @@
 {
   "id": "template-pet",
   "name": "骨骼桌宠 DIY 模板",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Capsule Reminder Community",
-  "description": "兼容 KuroCat layers.json 的分层骨骼桌宠模板：支持眼神追鼠标、摸头笑眼冒爱心、打字小猫爪与自由替换立绘/语音",
+  "description": "兼容 KuroCat layers.json 的分层骨骼桌宠模板：内置 65% 立体键盘与小白鼠、眼神追鼠标、摸头笑眼冒爱心、左右小猫爪拍键/握鼠标",
   "layout": {
     "edge_width": "4px",
     "capsule_radius": "16px",
     "idle_mode": "pet",
-    "idle_width": 168,
-    "idle_height": 178,
+    "idle_width": 244,
+    "idle_height": 238,
     "pet_trigger": "click",
     "pet_flip_on_left": false,
-    "pet_free_drag": true
+    "pet_free_drag": true,
+    "pet_show_desk": true
   },
   "assets": {
     "pet_rig": "rig/layers.json",
