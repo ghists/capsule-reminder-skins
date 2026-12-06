@@ -1,0 +1,153 @@
+{
+  "canvas": {
+    "w": 1024,
+    "h": 1024
+  },
+  "headPivot": {
+    "x": 512,
+    "y": 595
+  },
+  "eyes": {
+    "left": {
+      "cx": 420,
+      "cy": 506,
+      "rx": 36,
+      "ry": 30
+    },
+    "right": {
+      "cx": 604,
+      "cy": 506,
+      "rx": 36,
+      "ry": 30
+    },
+    "color": "#3a2e48"
+  },
+  "showPaws": true,
+  "paws": {
+    "leftShoulder": {
+      "x": 450,
+      "y": 738
+    },
+    "rightShoulder": {
+      "x": 574,
+      "y": 738
+    },
+    "fill": "#eff6ff",
+    "outline": "#3a2e48",
+    "pad": "#f9b2c4"
+  },
+  "layers": [
+    {
+      "file": "layers/00_tail.png",
+      "x": 642,
+      "y": 660,
+      "w": 140,
+      "h": 170,
+      "name": "tail",
+      "z": 0,
+      "parallax": 0.08,
+      "role": "tail",
+      "headGroup": false,
+      "pivotX": 660,
+      "pivotY": 765
+    },
+    {
+      "file": "layers/02_ear_l.png",
+      "x": 262,
+      "y": 190,
+      "w": 160,
+      "h": 150,
+      "name": "ear-l",
+      "z": 2,
+      "parallax": 0.36,
+      "role": "ear_l",
+      "headGroup": true,
+      "pivotX": 342,
+      "pivotY": 310
+    },
+    {
+      "file": "layers/03_ear_r.png",
+      "x": 602,
+      "y": 190,
+      "w": 160,
+      "h": 150,
+      "name": "ear-r",
+      "z": 2,
+      "parallax": 0.36,
+      "role": "ear_r",
+      "headGroup": true,
+      "pivotX": 682,
+      "pivotY": 310
+    },
+    {
+      "file": "layers/04_body.png",
+      "x": 342,
+      "y": 635,
+      "w": 340,
+      "h": 230,
+      "name": "body",
+      "z": 3,
+      "parallax": 0.05,
+      "role": "body",
+      "headGroup": false,
+      "pivotX": 512,
+      "pivotY": 830
+    },
+    {
+      "file": "layers/06_head.png",
+      "x": 232,
+      "y": 230,
+      "w": 560,
+      "h": 480,
+      "name": "head",
+      "z": 6,
+      "parallax": 0.48,
+      "role": "head",
+      "headGroup": true,
+      "pivotX": 512,
+      "pivotY": 470
+    },
+    {
+      "file": "layers/07_ahoge.png",
+      "x": 452,
+      "y": 168,
+      "w": 120,
+      "h": 80,
+      "name": "ahoge",
+      "z": 7,
+      "parallax": 0.56,
+      "role": "ahoge",
+      "headGroup": true,
+      "pivotX": 512,
+      "pivotY": 236
+    },
+    {
+      "file": "layers/09_pupil_l.png",
+      "x": 386,
+      "y": 470,
+      "w": 68,
+      "h": 72,
+      "name": "pupil-l",
+      "z": 9,
+      "parallax": 0.6,
+      "role": "pupil_l",
+      "headGroup": true,
+      "pivotX": 420,
+      "pivotY": 506
+    },
+    {
+      "file": "layers/10_pupil_r.png",
+      "x": 570,
+      "y": 470,
+      "w": 68,
+      "h": 72,
+      "name": "pupil-r",
+      "z": 9,
+      "parallax": 0.6,
+      "role": "pupil_r",
+      "headGroup": true,
+      "pivotX": 604,
+      "pivotY": 506
+    }
+  ]
+}

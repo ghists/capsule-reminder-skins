@@ -1,17 +1,18 @@
 {
   "id": "star-neko",
   "name": "星夜猫娘 (Star Neko)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Capsule Reminder Community",
-  "description": "原创星夜猫娘贴边桌宠，含待机/悬停/拖拽/建议/闹钟 5 套姿态与星铃音效，可自由替换立绘与自定义语音",
+  "description": "原创星夜猫娘桌宠皮肤（无方框发光），含 5 套姿态与星铃音效，支持桌面自由拖放与靠边吸附",
   "layout": {
     "edge_width": "4px",
     "capsule_radius": "18px",
     "idle_mode": "pet",
-    "idle_width": 100,
-    "idle_height": 116,
+    "idle_width": 112,
+    "idle_height": 128,
     "pet_trigger": "click",
-    "pet_flip_on_left": true
+    "pet_flip_on_left": true,
+    "pet_free_drag": true
   },
   "assets": {
     "pet_idle": "assets/pet_idle.png",

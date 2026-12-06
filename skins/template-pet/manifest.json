@@ -1,24 +1,22 @@
 {
   "id": "template-pet",
-  "name": "自定义桌宠模板 (DIY)",
-  "version": "1.0.0",
-  "author": "Your Name",
-  "description": "空白桌宠开发模板：替换 assets/ 下的透明 PNG 立绘与 .wav/.mp3 语音即可做成专属桌宠",
+  "name": "骨骼桌宠 DIY 模板",
+  "version": "1.1.0",
+  "author": "Capsule Reminder Community",
+  "description": "兼容 KuroCat layers.json 的分层骨骼桌宠模板：支持眼神追鼠标、摸头笑眼冒爱心、打字小猫爪与自由替换立绘/语音",
   "layout": {
     "edge_width": "4px",
     "capsule_radius": "16px",
     "idle_mode": "pet",
-    "idle_width": 96,
-    "idle_height": 112,
+    "idle_width": 168,
+    "idle_height": 178,
     "pet_trigger": "click",
-    "pet_flip_on_left": true
+    "pet_flip_on_left": false,
+    "pet_free_drag": true
   },
   "assets": {
+    "pet_rig": "rig/layers.json",
     "pet_idle": "assets/pet_idle.png",
-    "pet_hover": "assets/pet_hover.png",
-    "pet_drag": "assets/pet_drag.png",
-    "pet_alert": "assets/pet_alert.png",
-    "pet_suggest": "assets/pet_suggest.png",
     "avatar_alert": "assets/pet_alert.png",
     "avatar_suggest": "assets/pet_suggest.png",
     "sound_notify": "assets/sound_notify.wav",

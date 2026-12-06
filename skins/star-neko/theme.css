@@ -1,4 +1,4 @@
-/* 外挂桌宠皮肤：星夜猫娘 (Star Neko) */
+/* 外挂桌宠皮肤：星夜猫娘 (Star Neko) v1.1.0 — 零方形发光 */
 :root {
   --edge-width: 4px;
   --edge-color: rgba(192, 132, 252, 0.92);
@@ -21,14 +21,6 @@
     0 18px 46px rgba(10, 6, 24, 0.64),
     0 0 24px rgba(192, 132, 252, 0.14),
     inset 0 1px 0 rgba(233, 213, 255, 0.18);
-}
-
-.pet-sprite {
-  filter: drop-shadow(0 5px 12px rgba(32, 16, 62, 0.42));
-}
-
-#capsule[data-state="idle"][data-pet-pose="hover"] .pet-sprite {
-  filter: drop-shadow(0 6px 16px rgba(192, 132, 252, 0.55));
 }
 
 .btn-primary {
