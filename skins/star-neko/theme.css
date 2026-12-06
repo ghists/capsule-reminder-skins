@@ -1,0 +1,48 @@
+/* 外挂桌宠皮肤：星夜猫娘 (Star Neko) */
+:root {
+  --edge-width: 4px;
+  --edge-color: rgba(192, 132, 252, 0.92);
+  --capsule-bg: rgba(24, 20, 42, 0.94);
+  --capsule-border: rgba(196, 181, 253, 0.28);
+  --capsule-blur: 18px;
+  --capsule-radius: 18px;
+  --surface-subtle: rgba(196, 181, 253, 0.08);
+  --surface-hover: rgba(196, 181, 253, 0.16);
+  --surface-panel: rgba(17, 14, 32, 0.96);
+  --surface-input: rgba(14, 11, 26, 0.88);
+  --text-primary: #f5f3ff;
+  --text-secondary: #c4b5fd;
+  --accent-color: #c084fc;
+  --danger-color: #fb7185;
+}
+
+.capsule-panel {
+  box-shadow:
+    0 18px 46px rgba(10, 6, 24, 0.64),
+    0 0 24px rgba(192, 132, 252, 0.14),
+    inset 0 1px 0 rgba(233, 213, 255, 0.18);
+}
+
+.pet-sprite {
+  filter: drop-shadow(0 5px 12px rgba(32, 16, 62, 0.42));
+}
+
+#capsule[data-state="idle"][data-pet-pose="hover"] .pet-sprite {
+  filter: drop-shadow(0 6px 16px rgba(192, 132, 252, 0.55));
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #c084fc, #a855f7);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #d8b4fe, #c084fc);
+}
+
+#capsule[data-state="alert"] .capsule-panel {
+  border-color: rgba(251, 113, 133, 0.62);
+  box-shadow:
+    0 18px 46px rgba(10, 6, 24, 0.68),
+    0 0 28px rgba(251, 113, 133, 0.26);
+}

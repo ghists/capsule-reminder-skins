@@ -1,0 +1,17 @@
+/* DIY 桌宠主题样式模板 */
+:root {
+  --edge-width: 4px;
+  --edge-color: rgba(125, 211, 252, 0.9);
+  --capsule-bg: rgba(20, 24, 34, 0.94);
+  --capsule-border: rgba(148, 163, 184, 0.26);
+  --capsule-blur: 16px;
+  --capsule-radius: 16px;
+  --surface-subtle: rgba(255, 255, 255, 0.06);
+  --surface-hover: rgba(255, 255, 255, 0.13);
+  --surface-panel: rgba(16, 20, 30, 0.96);
+  --surface-input: rgba(12, 16, 24, 0.88);
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --accent-color: #38bdf8;
+  --danger-color: #f87171;
+}

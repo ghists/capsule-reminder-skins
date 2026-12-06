@@ -1,0 +1,28 @@
+{
+  "id": "star-neko",
+  "name": "星夜猫娘 (Star Neko)",
+  "version": "1.0.0",
+  "author": "Capsule Reminder Community",
+  "description": "原创星夜猫娘贴边桌宠，含待机/悬停/拖拽/建议/闹钟 5 套姿态与星铃音效，可自由替换立绘与自定义语音",
+  "layout": {
+    "edge_width": "4px",
+    "capsule_radius": "18px",
+    "idle_mode": "pet",
+    "idle_width": 100,
+    "idle_height": 116,
+    "pet_trigger": "click",
+    "pet_flip_on_left": true
+  },
+  "assets": {
+    "pet_idle": "assets/pet_idle.png",
+    "pet_hover": "assets/pet_hover.png",
+    "pet_drag": "assets/pet_drag.png",
+    "pet_alert": "assets/pet_alert.png",
+    "pet_suggest": "assets/pet_suggest.png",
+    "avatar_alert": "assets/pet_alert.png",
+    "avatar_suggest": "assets/pet_suggest.png",
+    "sound_notify": "assets/sound_notify.wav",
+    "sound_suggest": "assets/sound_suggest.wav",
+    "sound_launch": "assets/sound_launch.wav"
+  }
+}
