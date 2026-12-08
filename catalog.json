@@ -1,0 +1,17 @@
+{
+  "schema": "capsule-reminder-skin-catalog-v1",
+  "skins": [
+    {
+      "id": "star-neko",
+      "name": "星夜猫娘",
+      "version": "1.1.0",
+      "author": "Capsule Reminder Official",
+      "description": "原创二次元贴边桌宠，包含待机、悬停招手、建议灵光、闹钟到点、拎起拖动 5 套透明立绘、3 首星铃提示音及暗紫星夜主题。",
+      "idle_mode": "pet",
+      "has_rig": false,
+      "preview_url": "https://raw.githubusercontent.com/ghists/capsule-reminder-skins/main/skins/star-neko/assets/pet_idle.png",
+      "download_url": "https://github.com/ghists/capsule-reminder-skins/releases/download/v1.1.0/star-neko-pet-skin-v1.1.0.zip",
+      "tags": ["官方示例", "单图桌宠", "含星铃音效"]
+    }
+  ]
+}
